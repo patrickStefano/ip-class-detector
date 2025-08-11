@@ -1,0 +1,170 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #4f9aff, #1f1f1f);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+  animation: fadeIn 1s ease-in-out;
+}
+
+input {
+  padding: 10px;
+  width: 200px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+button {
+  padding: 10px 15px;
+  margin-left: 10px;
+  background: #ff9800;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #e68a00;
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 20px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* the documentation button */
+.button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #ff9800;
+  color: white;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.button:hover {
+  background: #e68a00;
+}
+
+/* General resets and base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  background-color: #f9f9f9;
+}
+
+body {
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Container styling */
+.container {
+  max-width: 800px;
+  margin: 30px auto;
+  background: white;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+h1 {
+  color: #0078d4;
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+h2 {
+  color: #005a9e;
+  margin-top: 30px;
+  margin-bottom: 12px;
+  font-size: 1.8rem;
+  border-bottom: 2px solid #0078d4;
+  padding-bottom: 6px;
+}
+
+/* Paragraphs */
+p {
+  font-size: 1.1rem;
+  margin-bottom: 18px;
+  color: #555;
+}
+
+/* Lists */
+ul {
+  margin-left: 20px;
+  margin-bottom: 25px;
+}
+
+li {
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #222;
+}
+
+/* Button */
+.button {
+  display: inline-block;
+  background-color: #0078d4;
+  color: white;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+  margin-top: 30px;
+  text-align: center;
+  user-select: none;
+}
+
+.button:hover {
+  background-color: #005a9e;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .container {
+    padding: 20px 25px;
+  }
+  h1 {
+    font-size: 2rem;
+  }
+  h2 {
+    font-size: 1.4rem;
+  }
+}
+
+
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
